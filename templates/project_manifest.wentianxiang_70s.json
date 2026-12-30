@@ -1,0 +1,218 @@
+{
+  "meta": {
+    "title_plain": "文天祥大都就义",
+    "mode": "pure_dialogue",
+    "duration_tier": "short_epic",
+    "cover_title": "文天祥",
+    "cover_subtitle": "宁死不屈",
+    "aspect_ratio": "16:9",
+    "climax_clip_id": "CLIP_04",
+    "climax_offset_in_clip_sec": 4.8
+  },
+  "models": {
+    "image_model": "gemini-2.5-flash-image-preview",
+    "video_model": "gemini-omni-1.2-flash",
+    "video_resolution": "1080p"
+  },
+  "epitaph": {
+    "duration_sec": 6.2,
+    "lines": [
+      "公元1283年1月9日",
+      "南宋右丞相文天祥于元大都柴市从容就义，终年四十七岁。",
+      "妻欧阳氏收尸时，于衣带中见其绝笔：",
+      "“孔曰成仁，孟曰取义；而今而后，庶几无愧！”",
+      "中华气节，永存不灭。"
+    ]
+  },
+  "voice_profiles": {
+    "WENTIANXIANG": "Hoarse, weathered, deeply dignified 47-year-old Chinese male scholar voice (exhausted from three years in prison yet burning with unyielding iron resolve, trembling slightly with restrained tears, authentic historical drama actor delivery, consistent voice across all clips).",
+    "KUBLAI": "Deep, commanding, resonant 67-year-old aged emperor Mandarin male voice (heavy imperial authority mixed with reluctant awe, slow deliberate cadence, consistent voice across clips).",
+    "GUARD": "Harsh, rough 35-year-old northern soldier Mandarin male bark.",
+    "COMMONER": "Heartbroken, tear-choked elderly Chinese civilian male voice crying out clearly in grief."
+  },
+  "assets": [
+    {
+      "id": "CHAR_01_WENTIANXIANG",
+      "aspect_ratio": "16:9",
+      "output": "assets/CHAR_01_WENTIANXIANG.jpg",
+      "prompt": "Prestigious live-action Chinese historical cinema character turnaround reference sheet (front view, three-quarter view, side profile) of 47-year-old Southern Song Prime Minister Wen Tianxiang in captivity. Gaunt, noble, unyielding scholarly Chinese face, deep sorrowful yet fearless eyes, faint dried blood scratch on right cheekbone, messy black hair streaked with grey tied in a rough loose topknot, weathered grey-streaked beard, wearing tattered dirty grey-beige coarse hemp prisoner robes (宋末囚衣) with dark iron wrist chains. Realistic 35mm film photography lighting on neutral dark grey studio backdrop. ZERO text, ZERO labels, ZERO watermarks."
+    },
+    {
+      "id": "CHAR_02_KUBLAI",
+      "aspect_ratio": "16:9",
+      "output": "assets/CHAR_02_KUBLAI.jpg",
+      "prompt": "Prestigious live-action Chinese historical cinema character turnaround reference sheet (front view, three-quarter view) of 67-year-old Yuan Dynasty Emperor Kublai Khan (元世祖忽必烈). Broad, imposing weathered Mongol emperor face, piercing eyes, grey-white beard and braided side locks, wearing a heavy dark gold-and-black brocade Yuan imperial robe trimmed with dark sable fur and an authentic Yuan fur-trimmed imperial court hat. Realistic 35mm film photography lighting on neutral dark grey studio backdrop. ZERO text, ZERO labels, ZERO watermarks."
+    },
+    {
+      "id": "SCENE_01_DUNGEON",
+      "aspect_ratio": "16:9",
+      "output": "assets/SCENE_01_DUNGEON.jpg",
+      "prompt": "Cinematic live-action Chinese historical drama film still of a dark, freezing Yuan Dynasty stone dungeon cell in Dadu at night. High iron-barred window casting a cold slate-blue winter moonbeam onto damp stone walls and scattered straw, a tiny flickering warm oil lamp on a rough low wooden table with an ink brush. Anamorphic 35mm film grain, moody chiaroscuro lighting, NO characters, NO text."
+    },
+    {
+      "id": "SCENE_02_PALACE",
+      "aspect_ratio": "16:9",
+      "output": "assets/SCENE_02_PALACE.jpg",
+      "prompt": "Cinematic live-action Chinese historical drama film still of a grand, intimidating Yuan Dynasty imperial palace throne hall in Dadu. Towering dark lacquered timber pillars, smoky cold winter light shafts slanting across dark stone flagstones, glowing bronze fire braziers, elevated carved imperial throne dais in the background. Shot on 35mm film, epic scale, NO characters, NO text."
+    },
+    {
+      "id": "SCENE_03_EXECUTION_SNOW",
+      "aspect_ratio": "16:9",
+      "output": "assets/SCENE_03_EXECUTION_SNOW.jpg",
+      "prompt": "Cinematic live-action Chinese historical drama film still of Dadu Chaishi (柴市) outdoor execution square in a bleak winter snowstorm. Weathered dark wooden raised platform dusted with fresh white snow, dark tattered banners flapping in cold wind, heavy overcast grey sky and falling snowflakes. Shot on 35mm film, solemn tragic atmosphere, NO characters, NO text."
+    }
+  ],
+  "videos": [
+    {
+      "id": "CLIP_01",
+      "act": 1,
+      "output": "clips/CLIP_01_dungeon_oath.mp4",
+      "duration_sec": 8,
+      "trim_start": 0.15,
+      "trim_end": 7.95,
+      "xfade_after": 0.25,
+      "nameplate": { "name": "文天祥", "title": "宋朝右丞相", "side": "left", "start": 0.55, "end": 3.85 },
+      "is_dialogue": true,
+      "speaker_profile": "WENTIANXIANG",
+      "dialogue_line": "人生自古谁无死，留取丹心照汗青。",
+      "subs": [
+        { "start": 3.00, "end": 5.25, "text": "人生自古谁无死" },
+        { "start": 5.45, "end": 7.65, "text": "留取丹心照汗青" }
+      ],
+      "refs": ["CHAR_01_WENTIANXIANG", "SCENE_01_DUNGEON"],
+      "prompt": "ONE continuous uncut FULL-SCREEN 16:9 live-action Chinese historical drama close-up shot inside the dark freezing stone dungeon cell lit by a flickering warm oil lamp and cold blue window light. Wen Tianxiang (matching reference character, tattered grey prisoner robe, iron wrist chains, grey-streaked hair and beard) slowly lifts his gaunt bruised face toward the high barred window, eyes glistening with unshed tears yet burning with quiet iron resolve, and speaks softly in Mandarin Chinese: \"人生自古谁无死，留取丹心照汗青。\" Natural oil-lamp crackle and cold wind tone only, STRICTLY NO background music, NO subtitles, NO text."
+    },
+    {
+      "id": "CLIP_02",
+      "act": 1,
+      "output": "clips/CLIP_02_guard_summon.mp4",
+      "duration_sec": 8,
+      "trim_start": 0.15,
+      "trim_end": 6.85,
+      "xfade_after": 0.30,
+      "is_dialogue": true,
+      "speaker_profile": "GUARD",
+      "dialogue_line": "文天祥，陛下宣你上殿！",
+      "subs": [
+        { "start": 1.80, "end": 4.50, "text": "文天祥 陛下宣你上殿" }
+      ],
+      "refs": ["CHAR_01_WENTIANXIANG", "SCENE_01_DUNGEON"],
+      "prompt": "ONE continuous uncut FULL-SCREEN 16:9 live-action Chinese historical drama medium shot inside the dark stone prison cell. The heavy wooden prison door swings open with flickering torchlight; an armored Yuan Dynasty guard steps into the doorway and shouts sternly in Mandarin Chinese: \"文天祥，陛下宣你上殿！\" In the foreground, Wen Tianxiang in tattered grey prisoner robes slowly rises to his feet as his iron wrist chains clink. Natural door creak and iron chain foley only, STRICTLY NO background music, NO subtitles, NO text."
+    },
+    {
+      "id": "CLIP_03",
+      "act": 2,
+      "output": "clips/CLIP_03_kublai_offer.mp4",
+      "duration_sec": 8,
+      "trim_start": 0.15,
+      "trim_end": 7.65,
+      "xfade_after": 0.15,
+      "nameplate": { "name": "忽必烈", "title": "元世祖", "side": "left", "start": 0.45, "end": 3.65 },
+      "is_dialogue": true,
+      "speaker_profile": "KUBLAI",
+      "dialogue_line": "你若肯归顺大元，朕便封你做宰相。",
+      "subs": [
+        { "start": 1.80, "end": 4.25, "text": "你若肯归顺大元" },
+        { "start": 4.50, "end": 6.95, "text": "朕便封你做宰相" }
+      ],
+      "refs": ["CHAR_02_KUBLAI", "SCENE_02_PALACE"],
+      "prompt": "ONE continuous uncut FULL-SCREEN 16:9 live-action Chinese historical drama low-angle medium close-up inside the grand shadowy Yuan palace throne hall. Kublai Khan (matching reference emperor in dark sable-trimmed gold brocade robe and fur court crown) leans forward slightly on his elevated throne, gazing downward with piercing imperial authority and speaks in a deep commanding Mandarin voice: \"你若肯归顺大元，朕便封你做宰相。\" Subtle brazier fire crackle and hall ambience only, STRICTLY NO background music, NO subtitles, NO text."
+    },
+    {
+      "id": "CLIP_04",
+      "act": 2,
+      "output": "clips/CLIP_04_wen_refusal.mp4",
+      "duration_sec": 8,
+      "trim_start": 0.15,
+      "trim_end": 7.95,
+      "xfade_after": 0.40,
+      "is_dialogue": true,
+      "speaker_profile": "WENTIANXIANG",
+      "dialogue_line": "国亡不能救，唯求一死，绝不归顺！",
+      "subs": [
+        { "start": 1.65, "end": 4.80, "text": "国亡不能救 唯求一死" },
+        { "start": 4.95, "end": 6.80, "text": "绝不归顺" }
+      ],
+      "refs": ["CHAR_01_WENTIANXIANG", "SCENE_02_PALACE"],
+      "prompt": "ONE continuous uncut FULL-SCREEN 16:9 live-action Chinese historical drama intense close-up inside the shadowy Yuan palace hall. Wen Tianxiang (matching reference character in tattered grey prisoner robe and iron chains) stands unbowed, refusing to kneel; tears well up in his reddened eyes and veins tense in his neck as he glares upward and speaks clearly with trembling, thunderous Mandarin defiance: \"国亡不能救，唯求一死，绝不归顺！\" Natural hall echo and chain clink only, STRICTLY NO background music, NO subtitles, NO text."
+    },
+    {
+      "id": "CLIP_05",
+      "act": 3,
+      "output": "clips/CLIP_05_snow_march.mp4",
+      "duration_sec": 8,
+      "trim_start": 0.15,
+      "trim_end": 7.85,
+      "xfade_after": 0.20,
+      "is_dialogue": false,
+      "subs": [],
+      "refs": ["CHAR_01_WENTIANXIANG", "SCENE_03_EXECUTION_SNOW"],
+      "prompt": "ONE continuous uncut FULL-SCREEN 16:9 live-action Chinese historical drama slow tracking medium-wide shot in heavy falling snow at Dadu outdoor execution square. Wen Tianxiang (matching reference character in tattered grey prisoner robe, grey-streaked hair blowing in cold wind, iron chains on wrists) walks calmly and steadily forward up the snow-dusted wooden steps onto the execution platform, head held high with serene dignity. Howling winter wind, footsteps crunching in snow, and heavy iron chain clinking foley only. STRICTLY NO speech, NO background music, NO subtitles, NO text."
+    },
+    {
+      "id": "CLIP_06",
+      "act": 3,
+      "output": "clips/CLIP_06_crowd_weeping.mp4",
+      "duration_sec": 8,
+      "trim_start": 0.20,
+      "trim_end": 7.40,
+      "xfade_after": 0.20,
+      "is_dialogue": true,
+      "speaker_profile": "COMMONER",
+      "dialogue_line": "文丞相，您是大宋的脊梁啊！",
+      "subs": [
+        { "start": 1.70, "end": 3.30, "text": "文丞相" },
+        { "start": 3.90, "end": 6.75, "text": "您是大宋的脊梁啊" }
+      ],
+      "refs": ["SCENE_03_EXECUTION_SNOW"],
+      "prompt": "ONE continuous uncut FULL-SCREEN 16:9 live-action Chinese historical drama emotional medium close-up below the snowy wooden platform in falling snow. Weeping ancient Chinese commoners in coarse winter hemp clothes kneel in the snow; a white-haired old man in the foreground weeps with tears on his wrinkled face and cries out clearly in grief-stricken elderly Mandarin Chinese: \"文丞相，您是大宋的脊梁啊！\" Winter wind and soft crowd sobbing ambience only, STRICTLY NO background music, NO subtitles, NO text."
+    },
+    {
+      "id": "CLIP_07",
+      "act": 3,
+      "output": "clips/CLIP_07_ask_south.mp4",
+      "duration_sec": 8,
+      "trim_start": 0.15,
+      "trim_end": 7.65,
+      "xfade_after": 0.20,
+      "is_dialogue": true,
+      "speaker_profile": "WENTIANXIANG",
+      "dialogue_line": "请问将军，哪边是南方？",
+      "subs": [
+        { "start": 3.80, "end": 6.65, "text": "请问将军 哪边是南方" }
+      ],
+      "refs": ["CHAR_01_WENTIANXIANG", "SCENE_03_EXECUTION_SNOW"],
+      "prompt": "ONE continuous uncut FULL-SCREEN 16:9 live-action Chinese historical drama intimate close-up on the snow-covered execution platform. White snowflakes rest on Wen Tianxiang's grey-streaked hair and eyelashes; his bruised gaunt face is extraordinarily calm and peaceful as he turns slightly toward an armored officer beside him and asks gently in hoarse calm Mandarin Chinese: \"请问将军，哪边是南方？\" Soft winter wind only, STRICTLY NO background music, NO subtitles, NO text."
+    },
+    {
+      "id": "CLIP_08",
+      "act": 3,
+      "output": "clips/CLIP_08_bow_south.mp4",
+      "duration_sec": 8,
+      "trim_start": 0.10,
+      "trim_end": 8.00,
+      "xfade_after": 0.45,
+      "is_dialogue": true,
+      "speaker_profile": "WENTIANXIANG",
+      "dialogue_line": "臣文天祥，报国至此！",
+      "subs": [
+        { "start": 3.80, "end": 6.30, "text": "臣文天祥 报国至此" }
+      ],
+      "refs": ["CHAR_01_WENTIANXIANG", "SCENE_03_EXECUTION_SNOW"],
+      "prompt": "ONE continuous uncut FULL-SCREEN 16:9 live-action Chinese historical drama solemn medium shot on the snowy wooden platform in falling snow. Wen Tianxiang (matching reference character in tattered grey prisoner robe and iron chains) faces forward toward the south, straightens his torn collar with chained hands, drops solemnly onto both knees in the snow, speaks tearfully and clearly in choked hoarse Mandarin Chinese \"臣文天祥，报国至此！\", and bows his forehead deeply down onto the snow-covered wooden planks. Cold winter wind and iron chain foley only, STRICTLY NO background music, NO subtitles, NO text."
+    },
+    {
+      "id": "CLIP_09",
+      "act": 3,
+      "output": "clips/CLIP_09_snow_finale.mp4",
+      "duration_sec": 8,
+      "trim_start": 0.10,
+      "trim_end": 6.60,
+      "xfade_after": 0.80,
+      "is_dialogue": false,
+      "subs": [],
+      "refs": ["SCENE_03_EXECUTION_SNOW"],
+      "prompt": "ONE continuous uncut FULL-SCREEN 16:9 live-action Chinese historical drama poetic wide shot at the snowy wooden platform under a vast brooding grey sky. A sudden heavy gust of winter wind sweeps swirling white snow across the empty snow-covered wooden planks and dark flapping banners as the camera slowly tilts upward into the blinding white snowfall. Pure haunting winter wind sound only, STRICTLY NO characters speaking, NO gore, NO background music, NO subtitles, NO text."
+    }
+  ]
+}

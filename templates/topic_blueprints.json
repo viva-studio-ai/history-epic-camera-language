@@ -1,0 +1,66 @@
+{
+  "blueprints": [
+    {
+      "id": "EPIC_01_WENTIANXIANG",
+      "category": "pure_dialogue",
+      "duration_tier": "short_epic (70s, 9 shots)",
+      "title": "文天祥大都就义：人生自古谁无死",
+      "cover_title": "文天祥",
+      "cover_subtitle": "宁死不屈",
+      "dynasty": "宋末元初 (1283)",
+      "summary": "死牢绝笔 -> 忽必烈金殿许以宰相劝降 -> 文天祥含泪拒顺 -> 柴市风雪百姓跪哭 -> 问明南向从容叩拜 -> 黑底血红衣带赞碑文。",
+      "manifest_template": "templates/project_manifest.wentianxiang_70s.json"
+    },
+    {
+      "id": "EPIC_02_YASHAN",
+      "category": "pure_dialogue",
+      "duration_tier": "mid_video (135s, 18 shots)",
+      "title": "崖山海战：陆秀夫负帝蹈海，十万军民相随",
+      "cover_title": "崖山海战",
+      "cover_subtitle": "负帝蹈海",
+      "dynasty": "南宋末年 (1279)",
+      "summary": "甲板夫妻诀别 -> 传令兵报敌军登船 -> 烛光船舱劝8岁幼帝殉国 -> 幼帝哭喊朕不投降 -> 陆秀夫背帝出舱跪别群臣 -> 泪点金句“陆卿抱紧些”纵身入海 -> 十万军民跳海与文天祥隔海痛哭 -> 红字碑文。"
+    },
+    {
+      "id": "EPIC_03_GENGGONG",
+      "category": "pure_dialogue",
+      "duration_tier": "mid_video (140s, 18 shots)",
+      "title": "耿恭十三将士归玉门：大汉孤城最后的脊梁",
+      "cover_title": "十三将士",
+      "cover_subtitle": "孤守疏勒",
+      "dynasty": "东汉 (公元75年)",
+      "summary": "匈奴数万围困疏勒孤城断水 -> 耿恭拜井涌泉 -> 煮铠甲弩筋充饥拒杀劝降使 -> 范羌迎雪夜突围 -> 仅剩十三人衣衫褴褛踏入玉门关 -> 守关将士全军跪迎。"
+    },
+    {
+      "id": "HYBRID_01_MAISHEN",
+      "category": "hybrid_story",
+      "duration_tier": "deep_story (210s, 24 shots)",
+      "title": "古代女子为什么宁可卖身葬父，也不自己找个坑埋了？",
+      "cover_title": "卖身葬父",
+      "cover_subtitle": "残酷真相",
+      "dynasty": "明清市井民俗",
+      "summary": "街头孝女插草标跪雪地（原生对白开场抓人）-> 旁白揭开三大残酷现实：①城内无主荒地皆属官田/宗族坟山，私埋即犯盗葬律要开棺发配；②穷苦流民无棺木寿衣会被邻里宗族视为大不孝驱逐；③签的是三年至五年“活契佣工”而非死契，借大户银两办体面丧事同时给自己一条灾年活路。",
+      "manifest_template": "templates/project_manifest.longform_hybrid_3min.json"
+    },
+    {
+      "id": "HYBRID_02_SHIBUSHUNLU",
+      "category": "hybrid_story",
+      "duration_tier": "mid_video (165s, 20 shots)",
+      "title": "什么是“师不顺路”？老祖宗留下的师徒潜规则",
+      "cover_title": "师不顺路",
+      "cover_subtitle": "医不叩门",
+      "dynasty": "古代传统行规",
+      "summary": "富家子弟拦路请顺路老木匠指点却遭婉拒（原生对白冲突）-> 旁白+三幕故事拆透“师不顺路、医不叩门、法不轻传”：不花代价随口得来的真传没人珍惜，反会在学砸后怨恨师父；真正求道必先备礼登门立诚心。"
+    },
+    {
+      "id": "HYBRID_03_JUREN",
+      "category": "hybrid_story",
+      "duration_tier": "deep_story (195s, 22 shots)",
+      "title": "古代山贼连官银都敢劫，为什么唯独不敢动进京赶考的举人？",
+      "cover_title": "打劫举人",
+      "cover_subtitle": "灭顶之灾",
+      "dynasty": "明清科举制度",
+      "summary": "小喽啰拦下背书箱穷书生，老寨主看见“礼部会试火牌/路引”当场吓瘫跪地奉银送行（强戏剧反差对白）-> 旁白拆透三大铁拳：举人已有功名见知县不跪、劫会试等同打朝廷脸面必招州府剿匪、同年考生日后入阁当巡抚必连根拔起。"
+    }
+  ]
+}

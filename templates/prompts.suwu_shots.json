@@ -1,0 +1,72 @@
+[
+ {
+  "id": "N01_IMG",
+  "refs": [
+   "Envoy holding staff",
+   "Interior of Xiongnu"
+  ],
+  "prompt": "Extreme close-up, 100mm lens, shallow depth of field. A man's right hand grips a man-height plain bamboo envoy staff with three tiers of thick red yak-tail tassels tied one below another near its top. Only the hand, the black-and-red Han wide sleeve cuff and the red tassels are in frame; NO face visible. Knuckles white from the tight grip. Warm firelight from the lower left flickers on skin and bamboo; the dark royal tent interior is an out-of-focus blur behind. Prestigious live-action Chinese historical cinema, realistic 35mm film photography, natural film grain, desaturated cold palette with warm firelight accents. ZERO text, ZERO subtitles, ZERO watermarks, no letterbox bars."
+ },
+ {
+  "id": "N01",
+  "sec": 3,
+  "prompt": "Start from exactly this image. Locked-off extreme close-up. The hand slowly tightens its grip on the bamboo staff, knuckles whitening; the red tassels sway very slightly; firelight flickers across the hand. No face, no speech, no music. Sound: low fire crackle only. Prestigious live-action Chinese historical cinema, realistic 35mm film photography, natural film grain, desaturated cold palette with warm firelight accents. ZERO text, ZERO subtitles, ZERO watermarks, no letterbox bars."
+ },
+ {
+  "id": "N07_IMG",
+  "refs": [
+   "Frozen shore of Northern Sea"
+  ],
+  "prompt": "Extreme wide shot, 24mm lens from a distant high ridge. An endless flat white snowfield and frozen lake under a huge grey sky; the sky fills the upper two thirds. In the lower third one tiny lone man in dark robes holding a long staff, only about two percent of the frame height, with nine tiny sheep scattered irregularly around him. No buildings, no trees, no other people. Overwhelming emptiness. Prestigious live-action Chinese historical cinema, realistic 35mm film photography, natural film grain, desaturated cold palette with warm firelight accents. ZERO text, ZERO subtitles, ZERO watermarks, no letterbox bars."
+ },
+ {
+  "id": "N07",
+  "sec": 5,
+  "prompt": "Start from exactly this image. Extreme wide locked-off shot, no zoom. Blowing snow streams across the ice from left to right. The tiny man takes a few slow steps, the scattered tiny sheep drift along unevenly, not in a line. No speech, no music. Sound: long empty wind. Prestigious live-action Chinese historical cinema, realistic 35mm film photography, natural film grain, desaturated cold palette with warm firelight accents. ZERO text, ZERO subtitles, ZERO watermarks, no letterbox bars."
+ },
+ {
+  "id": "N10_IMG",
+  "refs": [
+   "Envoy holding staff",
+   "Frozen shore of Northern Sea"
+  ],
+  "prompt": "Tight close-up of the TOP of a man-height plain bamboo envoy staff with three tiers of thick red yak-tail tassels tied one below another near its top, the staff standing vertically exactly in the centre of the frame, camera at the height of the tassels, 85mm lens. A young strong hand in a black-and-red sleeve grips the bamboo at the very bottom edge of the frame. Three full, bright red tassel tiers. Heavy winter snowstorm, white-grey background out of focus. Prestigious live-action Chinese historical cinema, realistic 35mm film photography, natural film grain, desaturated cold palette with warm firelight accents. ZERO text, ZERO subtitles, ZERO watermarks, no letterbox bars."
+ },
+ {
+  "id": "N10",
+  "sec": 3,
+  "prompt": "Start from exactly this image. Locked-off camera, the staff stays exactly centred and vertical. Snow streaks past in the wind. There are exactly THREE tassels and each one stays a single whole tassel, tied at its own knot; only the loose hair ends flutter gently a few centimetres to the right. No tassel splits, stretches, multiplies or comes off. No speech, no music. Sound: howling blizzard. Prestigious live-action Chinese historical cinema, realistic 35mm film photography, natural film grain, desaturated cold palette with warm firelight accents. ZERO text, ZERO subtitles, ZERO watermarks, no letterbox bars."
+ },
+ {
+  "id": "N11_IMG",
+  "refs": [],
+  "prompt": "Keep EXACTLY the same camera position, framing, lens and the vertical staff in the centre of this image. Change only the season and the wear: now late autumn, dry yellow grass steppe out of focus under a dull sky, no snow. Only ONE tassel tier is left on the staff, thin, frayed and faded to a dusty brownish pink; the two upper tiers are gone, leaving bare bamboo with worn cord marks. The hand at the bottom edge is older, tanned and chapped, in a torn faded sleeve. Prestigious live-action Chinese historical cinema, realistic 35mm film photography, natural film grain, desaturated cold palette with warm firelight accents. ZERO text, ZERO subtitles, ZERO watermarks, no letterbox bars."
+ },
+ {
+  "id": "N11",
+  "sec": 3,
+  "prompt": "Start from exactly this image. Locked-off camera, the staff stays exactly centred and vertical. The one thin faded tassel flutters weakly in a dry wind; a few red hairs break loose and blow away. Yellow grass sways out of focus. No speech, no music. Sound: dry autumn wind. Prestigious live-action Chinese historical cinema, realistic 35mm film photography, natural film grain, desaturated cold palette with warm firelight accents. ZERO text, ZERO subtitles, ZERO watermarks, no letterbox bars."
+ },
+ {
+  "id": "N12_IMG",
+  "refs": [],
+  "prompt": "Keep EXACTLY the same camera position, framing, lens and the vertical staff in the centre of this image. Change only the season and the wear: now a pale quiet winter morning with light snowfall. The staff is completely bare, polished smooth bamboo, NO tassels at all. The hand at the bottom edge is an old man's hand, deeply wrinkled, cracked by frost, in a ragged patched sheepskin cuff. Prestigious live-action Chinese historical cinema, realistic 35mm film photography, natural film grain, desaturated cold palette with warm firelight accents. ZERO text, ZERO subtitles, ZERO watermarks, no letterbox bars."
+ },
+ {
+  "id": "N12",
+  "sec": 3,
+  "prompt": "Start from exactly this image. Locked-off camera, the bare staff stays exactly centred and vertical. A few quiet snowflakes fall. The old wrinkled hand slowly closes tighter around the bamboo. No speech, no music. Sound: near silence, faint wind. Prestigious live-action Chinese historical cinema, realistic 35mm film photography, natural film grain, desaturated cold palette with warm firelight accents. ZERO text, ZERO subtitles, ZERO watermarks, no letterbox bars."
+ },
+ {
+  "id": "N14_IMG",
+  "refs": [
+   "Envoy holding staff"
+  ],
+  "prompt": "Close-up in three-quarter profile, 85mm lens, of the same white-haired 59-year-old Su Wu with long white beard and ragged sheepskin coat, sitting by a campfire at dusk on the frozen snowfield. He is looking away past the right edge of the frame toward the far horizon, not at anyone. Warm orange firelight on one side of the wrinkled face, cold blue dusk on the other. The bare bamboo staff leans against his shoulder. Mouth closed. Prestigious live-action Chinese historical cinema, realistic 35mm film photography, natural film grain, desaturated cold palette with warm firelight accents. ZERO text, ZERO subtitles, ZERO watermarks, no letterbox bars."
+ },
+ {
+  "id": "N14",
+  "sec": 3,
+  "prompt": "Start from exactly this image. Locked-off close-up. He keeps gazing far away to the right, silent, mouth closed the whole time; firelight flickers on his cheek; he blinks once slowly, his eyes grow wet. He does not speak. No music. Sound: campfire and faint wind. Prestigious live-action Chinese historical cinema, realistic 35mm film photography, natural film grain, desaturated cold palette with warm firelight accents. ZERO text, ZERO subtitles, ZERO watermarks, no letterbox bars."
+ }
+]

@@ -1,0 +1,142 @@
+{
+  "meta": {
+    "title_plain": "古代女子为什么卖身葬父",
+    "mode": "hybrid_story",
+    "duration_tier": "mid_video_3min",
+    "cover_title": "卖身葬父",
+    "cover_subtitle": "残酷真相",
+    "aspect_ratio": "16:9",
+    "climax_clip_id": "CLIP_05",
+    "climax_offset_in_clip_sec": 1.0
+  },
+  "audio": {
+    "narrator_voice": "zh-CN-YunjianNeural",
+    "narration_rate": "-3%",
+    "narration_pitch": "-3Hz"
+  },
+  "models": {
+    "image_model": "gemini-2.5-flash-image-preview",
+    "video_model": "gemini-omni-1.2-flash",
+    "video_resolution": "1080p"
+  },
+  "epitaph": {
+    "duration_sec": 5.8,
+    "lines": [
+      "古籍里的每一句“卖身葬父”，从来不是戏文里的浪漫桥段。",
+      "那是灾荒年代底层百姓，在律法、宗族与饥寒夹缝里，",
+      "用几年人身自由换先人入土为安、换自己活过寒冬的最后体面。"
+    ]
+  },
+  "voice_profiles": {
+    "LINWAN": "Tear-choked, gentle yet resilient 19-year-old ancient Chinese young woman voice trembling in freezing wind.",
+    "PASSERBY": "Skeptical, curious 40-year-old Ming Dynasty townsman Mandarin voice.",
+    "BAILIFF": "Stern, authoritative 45-year-old Ming Dynasty county patrol officer Mandarin voice.",
+    "STEWARD": "Calm, pragmatic 55-year-old wealthy household steward Mandarin voice."
+  },
+  "assets": [
+    {
+      "id": "CHAR_01A_LINWAN_MOURNING",
+      "aspect_ratio": "16:9",
+      "output": "assets/CHAR_01A_LINWAN_MOURNING.jpg",
+      "prompt": "Prestigious live-action Chinese historical cinema character turnaround sheet of a 19-year-old Ming Dynasty poor commoner young woman (Lin Wan) in coarse unbleached white hemp mourning clothes (粗麻孝服) with a straw stalk marker tucked behind her hair bun, pale cold-reddened face, tearful resilient eyes. Neutral studio film lighting, ZERO text."
+    },
+    {
+      "id": "CHAR_01B_LINWAN_SERVANT",
+      "aspect_ratio": "16:9",
+      "refs": ["CHAR_01A_LINWAN_MOURNING"],
+      "output": "assets/CHAR_01B_LINWAN_SERVANT.jpg",
+      "prompt": "Prestigious live-action Chinese historical cinema character turnaround sheet of the EXACT SAME 19-year-old young woman face and bone structure as reference image, now dressed in neat modest slate-blue Ming Dynasty household maidservant cotton jacket and apron (明代青布丫鬟衫裙), hair neatly tied. Neutral studio film lighting, ZERO text."
+    },
+    {
+      "id": "SCENE_01_SNOW_STREET",
+      "aspect_ratio": "16:9",
+      "output": "assets/SCENE_01_SNOW_STREET.jpg",
+      "prompt": "Cinematic live-action Ming Dynasty winter market street at dusk in light snow, weathered timber shopfronts, slushy stone road, straw mat laid near a stone wall. 35mm film still, NO people, NO text."
+    },
+    {
+      "id": "SCENE_02_WILD_HILL",
+      "aspect_ratio": "16:9",
+      "output": "assets/SCENE_02_WILD_HILL.jpg",
+      "prompt": "Cinematic live-action Ming Dynasty suburban hillside outside city walls in bleak winter, boundary stone tablet carved with clan/official land markers, bare trees and cold mist. 35mm film still, NO people, NO text."
+    },
+    {
+      "id": "SCENE_03_MANOR_GATE",
+      "aspect_ratio": "16:9",
+      "output": "assets/SCENE_03_MANOR_GATE.jpg",
+      "prompt": "Cinematic live-action Ming Dynasty wealthy merchant courtyard side-hall, dark wooden table with silver ingots, inkstone, and red-stamped labor contract paper under warm lantern light. 35mm film still, NO people, NO text."
+    }
+  ],
+  "videos": [
+    {
+      "id": "CLIP_01",
+      "act": 1,
+      "output": "clips/CLIP_01_hook_kneel.mp4",
+      "duration_sec": 8,
+      "trim_start": 0.15,
+      "trim_end": 7.80,
+      "xfade_after": 0.25,
+      "is_dialogue": true,
+      "speaker_profile": "LINWAN",
+      "dialogue_line": "求好心人买下民女，给家父买口薄棺安葬！",
+      "subs": [{ "start": 1.4, "end": 6.6, "text": "求好心人买下民女 给家父买口薄棺安葬" }],
+      "refs": ["CHAR_01A_LINWAN_MOURNING", "SCENE_01_SNOW_STREET"],
+      "prompt": "Close-up in falling dusk snow on a Ming Dynasty street. Lin Wan (matching reference mourning woman with straw marker in hair) kneels shivering beside a straw mat, bowing tearfully and speaking clearly in Mandarin: \"求好心人买下民女，给家父买口薄棺安葬！\""
+    },
+    {
+      "id": "CLIP_02",
+      "act": 1,
+      "output": "clips/CLIP_02_crowd_doubt.mp4",
+      "duration_sec": 8,
+      "trim_start": 0.15,
+      "trim_end": 7.40,
+      "xfade_after": 0.30,
+      "is_dialogue": true,
+      "speaker_profile": "PASSERBY",
+      "dialogue_line": "城外荒山野岭那么多，挖个坑埋了不就行了？",
+      "subs": [{ "start": 1.3, "end": 6.3, "text": "城外荒山野岭那么多 挖个坑埋了不就行了" }],
+      "refs": ["SCENE_01_SNOW_STREET"],
+      "prompt": "Medium shot of onlookers in winter cotton robes murmuring on the snowy Ming street; a 40-year-old townsman frowns skeptically and speaks in Mandarin: \"城外荒山野岭那么多，挖个坑埋了不就行了？\""
+    },
+    {
+      "id": "CLIP_03",
+      "act": 1,
+      "output": "clips/CLIP_03_vo_question.mp4",
+      "duration_sec": 8,
+      "trim_start": 0.15,
+      "trim_end": 7.85,
+      "xfade_after": 0.35,
+      "is_dialogue": false,
+      "narration": { "offset_sec": 0.35, "text": "这也是现代人看古装剧最大的疑惑，难道真是古人迂腐吗？" },
+      "refs": ["CHAR_01A_LINWAN_MOURNING", "SCENE_01_SNOW_STREET"],
+      "prompt": "Slow crane pull-back wide shot over the snowy Ming Dynasty street at dusk as cold wind blows snow across Lin Wan kneeling alone while hurried pedestrians walk past. STRICTLY NO speech, natural wind foley only."
+    },
+    {
+      "id": "CLIP_04",
+      "act": 2,
+      "output": "clips/CLIP_04_vo_land_law.mp4",
+      "duration_sec": 8,
+      "trim_start": 0.15,
+      "trim_end": 7.85,
+      "xfade_after": 0.25,
+      "is_dialogue": false,
+      "narration": { "offset_sec": 0.30, "text": "真相第一条就卡在土地上：在古代，城外根本没有你可以随便挖坑的无主之地。" },
+      "refs": ["SCENE_02_WILD_HILL"],
+      "prompt": "Slow dolly push-in toward a weathered stone boundary marker on a bleak winter hillside outside ancient city walls under grey mist. STRICTLY NO speech."
+    },
+    {
+      "id": "CLIP_05",
+      "act": 2,
+      "output": "clips/CLIP_05_bailiff_stop.mp4",
+      "duration_sec": 8,
+      "trim_start": 0.15,
+      "trim_end": 7.60,
+      "xfade_after": 0.30,
+      "is_dialogue": true,
+      "speaker_profile": "BAILIFF",
+      "dialogue_line": "大胆流民，敢在官山私自盗葬，一律杖八十！",
+      "subs": [{ "start": 1.2, "end": 6.4, "text": "大胆流民 敢在官山私自盗葬 一律杖八十" }],
+      "refs": ["SCENE_02_WILD_HILL"],
+      "prompt": "Medium shot on the winter hillside as two Ming county patrol bailiffs in dark uniforms holding wooden staffs block a poor peasant carrying a shovel; the lead bailiff shouts sternly in Mandarin: \"大胆流民，敢在官山私自盗葬，一律杖八十！\""
+    }
+  ]
+}
