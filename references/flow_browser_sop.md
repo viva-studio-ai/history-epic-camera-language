@@ -1,4 +1,4 @@
-# 内置浏览器操控 Google Flow 实操 SOP（支持 1–5 分钟分幕批跑 + 零上传尾帧接力）
+# 用 Google Flow 怎么操作（用别的模型，可以跳过这份）
 
 本指南适用于通过已登录的内置浏览器子代理直接操作 [Google Flow](https://flow.google.com/)（`Nano Banana 2.1` 生母图 + `Omni 1.2 Flash` 生音画同出视频）。
 

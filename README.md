@@ -7,12 +7,14 @@
 ## 多了什么
 
 - **镜头语言**：写分镜前要答的 4 个问题，和 6 条做法。见 `references/camera_language.md`。
-- **先出图，对了再变视频**：少花冤枉积分。
+- **先出图，对了再变视频**：少花冤枉钱。
 - **时长按内容定**：不再一律 8 秒。
 - **新的剪辑脚本** `scripts/cut_film.py`：声音能比画面早来、晚走，能推近、放慢、加时间地点小字，会提醒黑边。
 - **修了几处**：片尾字没居中，修好了；在苹果电脑上字幕会糊成一条线，现在找得到中文字体，找不到会直接报错；电脑合成的二胡和人声默认关掉，想要就把 `assemble_history_epic.py` 里的 `LEAD_MELODY` 改成 `1`。
 
 ## 怎么用
+
+用哪个视频生成模型都可以，能拿图当首帧生成视频就行，最好能自己出声说台词。每个模型收费不一样，Agent 会先查清你用的那个多少钱，报给你，你同意了再生成。
 
 1. 把这个文件夹放进你的 Agent 的 skills 目录（Claude Code 是 `~/.claude/skills/`）。
 2. 装好 `ffmpeg`，再装 Python 依赖：`python3 -m pip install numpy scipy opencv-python pillow`，要说书旁白再加 `edge-tts`。Mac 上提示不让装的话，先建一个独立环境：`python3 -m venv ~/venv-film && source ~/venv-film/bin/activate`，再装。
@@ -21,7 +23,7 @@
 ## 目录
 
 - `SKILL.md`：Agent 照着做的步骤
-- `references/`：镜头语言、朝代服装、踩过的坑、Flow 怎么操作
+- `references/`：镜头语言、朝代服装、踩过的坑、用 Google Flow 的操作说明（用别的模型可以不看）
 - `templates/`：剧本清单、《苏武牧羊》的剪辑表和部分提示词
 - `scripts/`：剪辑、配乐、旁白、抽尾帧。同名成片会直接覆盖，要留旧的先改名
 - `assets/fonts/`：片尾字用的毛笔字体

@@ -9,11 +9,6 @@
     "climax_clip_id": "CLIP_04",
     "climax_offset_in_clip_sec": 4.8
   },
-  "models": {
-    "image_model": "gemini-2.5-flash-image-preview",
-    "video_model": "gemini-omni-1.2-flash",
-    "video_resolution": "1080p"
-  },
   "epitaph": {
     "duration_sec": 6.2,
     "lines": [

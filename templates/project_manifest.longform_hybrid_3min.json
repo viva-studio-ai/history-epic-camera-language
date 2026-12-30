@@ -14,11 +14,6 @@
     "narration_rate": "-3%",
     "narration_pitch": "-3Hz"
   },
-  "models": {
-    "image_model": "gemini-2.5-flash-image-preview",
-    "video_model": "gemini-omni-1.2-flash",
-    "video_resolution": "1080p"
-  },
   "epitaph": {
     "duration_sec": 5.8,
     "lines": [
